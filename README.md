@@ -1,0 +1,2 @@
+# projekt2_informatyka_python_2025_26
+Symulacja procesu przemysłowego
